@@ -1,0 +1,4 @@
+Welcome to the Project8020 wiki!
+The purpose of private repositories is to save your code without having it open. Such as proprietary programs for you at the moment and that you don't want to share. Effectively it's just a place to back up your secret code in a remote repository.
+You shouldn't fret too much about your worries that your code may be lacking if you publish things openly. Just having an account on GitHub (at the moment) tells me that you're in a higher echelon of programmers, and in my experience, recruiters only check the code briefly on what you've done. Even though you have some mistakes in your code, it is still a better gauge for your prospective employer that you can do stuff, which matters more than anything.
+Almost 99% of all candidates don't indicate in their resumé how much they can program or design a program. Some "Senior Java programmers" I've met were so clueless that they didn't even know what an interface is or why they would use it.
